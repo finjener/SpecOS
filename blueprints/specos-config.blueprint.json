@@ -1,0 +1,35 @@
+{
+  "projectCode": "{{PROJECT_CODE_NAME}}",
+  "topology": "{{TOPOLOGY_MODE}}",
+  "docsRoot": "{{DOCS_ROOT}}",
+  "sourceRoot": "{{SOURCE_ROOT}}",
+  "hooksPath": "{{HOOKS_PATH}}",
+  "sharedRoot": "{{SHARED_ROOT}}",
+  "stackProfiles": ["{{STACK_PROFILE}}"],
+  "forbiddenCopies": [],
+  "appSurfaces": [],
+  "excludeDirs": [
+    ".git",
+    "node_modules",
+    "dist",
+    "build",
+    "vendor",
+    ".next",
+    "__pycache__"
+  ],
+  "budgets": {
+    "agentsMaxKB": 20,
+    "handoffMaxKB": 4,
+    "mapSliceMaxKB": 4,
+    "schemaMaxKB": 16,
+    "routeShimLines": 150,
+    "moduleLines": 350,
+    "cssLines": 400,
+    "dataLines": 750,
+    "maxFilesPerDir": 12
+  },
+  "gates": {
+    "relatedScript": "scripts/run-related-gates.sh",
+    "allScript": "scripts/run-all-gates.sh"
+  }
+}
